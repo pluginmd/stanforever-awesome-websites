@@ -269,6 +269,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://howdns.works](https://howdns.works/) : A fun and colorful explanation of how DNS works.
 * [https://hiring.cafe](https://hiring.cafe) : HiringCafe is building a 100x better job search engine: fast, comprehensive, honest, and useful for real people making real career decisions.
 * [https://hearthcalc.com](https://hearthcalc.com/) : Free, no-signup calculators for everyday pet and sleep questions — dog chocolate toxicity, dog age, dog food portions, sleep cycles, caffeine cutoff — each showing the published source (Merck Veterinary Manual, ASPCA, AKC/AVMA, Sleep Foundation, NIH) behind its numbers. :free:
+* [https://healthvietnam.com/en/tools](https://healthvietnam.com/en/tools) : Free, no-signup browser-private clinical and nutrition calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, blood pressure, due date, child growth) alongside an evidence-based multilingual health directory, 5 `SKILL.md` agent skills, and a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`) at https://github.com/healthvietnam/healthvietnam.com (informational, non-diagnostic). :free:
 
 ## I :
 * [https://www.ifixit.com](https://www.ifixit.com/) : The free repair guide for everything, written by everyone. :hammer:
